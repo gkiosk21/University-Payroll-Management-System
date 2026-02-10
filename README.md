@@ -521,4 +521,5 @@ The application ships with sample data inserted on first run:
 
 ## License
 
-This project was developed as part of the **HY360 course** (Files and Databases) at the University of Crete, Department of Computer Science.
+- This project was developed as part of the **HY360 course** (Files and Databases) at the University of Crete, Department of Computer Science.
+
