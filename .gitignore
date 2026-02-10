@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Smart Tomcat
+.smarttomcat/
+
+# Compiled output
+out/
+*.class
+
+# macOS
+.DS_Store
